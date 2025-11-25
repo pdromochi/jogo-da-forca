@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Forca</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- DEFINIR PALAVRA -->
+    <div class="setup-container">
+        <h2>Definir palavra</h2>
+        <input type="text" id="custom-word" placeholder="Digite a palavra" />
+        <button onclick="setCustomWord()">Confirmar palavra</button>
+    </div>
+
+    <!-- JOGO -->
+    <div class="game-container">
+        <h1>Jogo da Forca</h1>
+
+        <div id="word-container" class="word-container"></div>
+
+        <div class="guesses-container">
+            <h3>Letras já tentadas:</h3>
+            <p id="guesses"></p>
+        </div>
+
+        <div class="hangman-container">
+            <img id="hangman-image" src="0.png" alt="Forca">
+        </div>
+
+        <div class="message-container">
+            <p id="message"></p>
+        </div>
+
+        <input type="text" id="guess" maxlength="1" placeholder="Letra" />
+        <button onclick="guessLetter()">Tentar</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
